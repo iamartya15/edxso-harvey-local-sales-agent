@@ -1,5 +1,6 @@
 # Sellbird — Local Multi-Product AI Sales Agent (EDXSO Assignment 2 fork)
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 A fork of [Sellbird](https://github.com/ethanplusai/sellbird) (formerly Harvey, v0.4.0)
 rebuilt for EDXSO Assignment 2 as a **fully local, multi-product AI sales agent**.
 
@@ -143,3 +144,14 @@ replies (reply classification is 5/5 on them — see `evidence/`).
 GNU AGPL-3.0-only (upstream Sellbird 0.4.0; see `LICENSE` and `NOTICE`).
 This fork keeps the AGPL licence and upstream attribution; it is **not**
 re-licensed. Qwen3 model licence: Apache 2.0 (see `docs/TECHNICAL.md`).
+
+## Author
+
+**Amartya Kushwaha** — final-year B.Tech CSE (AI & ML), R.R. Institute of Modern Technology, Lucknow.
+
+- GitHub: [@iamartya15](https://github.com/iamartya15)
+- LinkedIn: [Amartya Kushwaha](https://www.linkedin.com/in/amartya-kushwaha-70204832b)
+
+## License
+
+See [LICENSE](LICENSE) for the license terms.
